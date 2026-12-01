@@ -2,13 +2,27 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23935673.svg)](https://doi.org/10.5281/zenodo.23935673)
 
-## Paper
+Low-rank estimation of tensor time series whose mode-wise subspaces change periodically over time, with error bounds and consistency guarantees.
+
+## IBIS 2026: manuscript
 
 **Error Bounds and Consistency for Periodicity-Aware Convex Estimation of Tensor Time Series with Mode-Wise Time-Varying Subspaces**
-Hiroki Hasegawa (University of Tsukuba), Technical Report, November 2026.
+Hiroki Hasegawa (University of Tsukuba), November 2026.
+
+Manuscript of the research presented at IBIS 2026 (Information-Based Induction Sciences Workshop), published on Zenodo as a technical report.
 
 - Zenodo: https://zenodo.org/records/23935673
 - DOI: [10.5281/zenodo.23935673](https://doi.org/10.5281/zenodo.23935673)
+
+## SAMIT 2026: results
+
+**心拍間の構造変化の定量化に向けた周期的テンソル部分空間解析** (OS5-3)
+Hiroki Hasegawa (University of Tsukuba).
+JAMIT Symposium on Advanced Medical Imaging Technology for Young Investigators (SAMIT) 2026.
+
+- Slides (PDF, Japanese): [SAMIT2026/SAMIT2026_hasegawa.pdf](SAMIT2026/SAMIT2026_hasegawa.pdf)
+- Applies the estimator to cardiac cine MRI (Sunnybrook Cardiac Data) with synthetic regional wall motion abnormalities, and compares it with HOOI, AJIVE and ACMTF on reconstruction accuracy (NMSE, PSNR, SSIM) and lesion preservation (Dice, recall, precision).
+- These cine MRI experiments are not yet included in the manuscript above.
 
 ## Citation
 
@@ -25,3 +39,7 @@ Hiroki Hasegawa (University of Tsukuba), Technical Report, November 2026.
   url         = {https://doi.org/10.5281/zenodo.23935673}
 }
 ```
+
+## License
+
+The MIT License in [LICENSE](LICENSE) applies to the code in this repository. The slides in `SAMIT2026/` are not covered by it; figures taken from other sources remain under their original terms (see the references in the slides).

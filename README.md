@@ -42,4 +42,12 @@ JAMIT Symposium on Advanced Medical Imaging Technology for Young Investigators (
 
 ## License
 
-The MIT License in [LICENSE](LICENSE) applies to the code in this repository. The slides in `SAMIT2026/` are not covered by it; figures taken from other sources remain under their original terms (see the references in the slides).
+The MIT License in [LICENSE](https://github.com/0x6869726f6b69/periodic-low-rank-tensor/blob/main/LICENSE) applies exclusively to the source code in this repository.
+
+The presentation slides in `SAMIT2026/` are expressly excluded from the MIT License.
+
+**© 2026 Hiroki Hasegawa. All rights reserved.**
+
+The slides are provided for viewing purposes only. Unauthorized downloading, reproduction, redistribution, modification, translation, republication, commercial use, and any other secondary use, in whole or in part, are prohibited without the prior written permission of the copyright holder, except as permitted by applicable law or GitHub's Terms of Service.
+
+Third-party figures and materials remain subject to their respective original copyright and licensing terms.
